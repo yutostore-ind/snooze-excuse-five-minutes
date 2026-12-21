@@ -4,7 +4,7 @@ import { dirname } from "node:path";
 const ENTRY =
   "Five more minutes, please — yesterday-me set you with such confidence, and I need those five minutes just to forgive him.";
 
-// Validation guards: exactly one line, 1-200 characters, not only whitespace.
+// Validation guards (gate: 1-200 chars): one line, not only whitespace.
 if (!ENTRY.trim() || ENTRY.includes("\n") || ENTRY.includes("\r")) {
   throw new Error("Entry must be a single non-empty line.");
 }
